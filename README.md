@@ -98,4 +98,4 @@ This repo integrated `face recognition SDK`, which requires a license for each `
   
   This file contains the necessary code for implementing the camera screen and performing face detection.
 ## Contact US
-For any inquiries or questions, please contact us on [WhatsApp](https://wa.me/+15168245948).
+For any inquiries or questions, please contact us on [WhatsApp](https://wa.me/+19162702374).
